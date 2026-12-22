@@ -1,0 +1,286 @@
+#:schema https://docs.typora.io/schema/theme-1.json
+name = "Prism Glass"
+color-scheme = "auto"
+author = "Custom"
+version = "2.0.0"
+description = "Restrained glass: a translucent window and sidebar around a calm, near-opaque reading sheet."
+css = "theme.css"
+
+[[fonts]]
+family = "Inter"
+src = "fonts/inter-var.woff2"
+weight = "100 900"
+style = "normal"
+
+[[fonts]]
+family = "Inter"
+src = "fonts/inter-italic-var.woff2"
+weight = "100 900"
+style = "italic"
+
+[[fonts]]
+family = "JetBrains Mono"
+src = "fonts/jetbrains-mono-var.woff2"
+weight = "100 800"
+style = "normal"
+
+[vars]
+body-font = '"Inter", "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei UI", sans-serif'
+heading-font = '"Inter", "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei UI", sans-serif'
+mono-font = '"JetBrains Mono", Consolas, monospace'
+font-size = "16px"
+line-height = 1.75
+letter-spacing = "0"
+content-width = "780px"
+paragraph-spacing = "1em"
+
+[vars.light]
+bg = "#fbfbfc"
+text = "#2a2d34"
+heading = "#15171c"
+muted = "#737884"
+accent = "#4a6fa5"
+link = "#3d63a0"
+syntax-marker = "#a9adb7"
+border = "#e6e7eb"
+surface = "#f3f4f6"
+surface-hover = "#ecedf0"
+code-bg = "#f4f5f7"
+inline-code-bg = "#f0f1f4"
+highlight = "rgba(250, 204, 21, 0.28)"
+selection = "rgba(74, 111, 165, 0.16)"
+block-selection = "rgba(74, 111, 165, 0.10)"
+caret = "#4a6fa5"
+del = "#9a9ea8"
+placeholder = "#b0b4bd"
+alert-note = "#4a6fa5"
+alert-tip = "#3f8a6e"
+alert-important = "#7a62a8"
+alert-warning = "#b07a2a"
+alert-caution = "#b5504a"
+inline-code-text = "#3a3f4a"
+quote-bar = "#d4d7dd"
+
+[vars.dark]
+bg = "#1d1f24"
+text = "#d6d8dd"
+heading = "#f1f2f4"
+muted = "#8a8f99"
+accent = "#8fb0dd"
+link = "#9dbbe4"
+syntax-marker = "#5d626c"
+border = "#2f3239"
+surface = "#25282e"
+surface-hover = "#2c2f36"
+code-bg = "#23262c"
+inline-code-bg = "#2a2d34"
+highlight = "rgba(250, 204, 21, 0.22)"
+selection = "rgba(143, 176, 221, 0.24)"
+block-selection = "rgba(143, 176, 221, 0.14)"
+caret = "#a9c2e6"
+del = "#6e737d"
+placeholder = "#5d626c"
+alert-note = "#8fb0dd"
+alert-tip = "#7cc4a5"
+alert-important = "#b3a0db"
+alert-warning = "#d9aa5f"
+alert-caution = "#e08a83"
+inline-code-text = "#dfe1e6"
+quote-bar = "#3b3f47"
+
+[syntax]
+light = "github-light"
+dark = "github-dark-dimmed"
+
+[layout]
+sidebar = "bare"
+editor = "card"
+detail = "bare"
+
+[chrome]
+surface-radius = "10px"
+surface-inset = "8px"
+surface-gap = "8px"
+fullscreen-sidebar = "keep"
+border = "transparent"
+divider-width = "0px"
+tree-selected-radius = "7px"
+
+[chrome.light]
+window-bg = "linear-gradient(165deg, #e8ebf0 0%, #eceef2 50%, #efedf0 100%)"
+window-glass = "linear-gradient(165deg, rgba(232, 235, 240, 0.55) 0%, rgba(239, 237, 240, 0.45) 100%)"
+page-bg = "rgba(251, 251, 252, 0.94)"
+sidebar-bg = "transparent"
+detail-bg = "transparent"
+surface-shadow = "0 1px 2px rgba(20, 24, 36, 0.04), 0 6px 20px rgba(20, 24, 36, 0.05)"
+surface-border = "rgba(20, 24, 36, 0.06)"
+text = "#2a2d34"
+text-muted = "#6b707b"
+text-faint = "#9a9ea8"
+accent = "#4a6fa5"
+divider = "rgba(20, 24, 36, 0.06)"
+hover-bg = "rgba(20, 24, 36, 0.045)"
+active-bg = "rgba(20, 24, 36, 0.075)"
+panel-bg = "rgba(252, 252, 253, 0.96)"
+panel-border = "rgba(20, 24, 36, 0.08)"
+tree-fg = "#3a3e47"
+tree-dir-fg = "#2a2d34"
+tree-icon = "#8a8f99"
+tree-selected-bg = "rgba(255, 255, 255, 0.75)"
+tree-selected-fg = "#15171c"
+tree-selected-shadow = "0 1px 2px rgba(20, 24, 36, 0.06)"
+
+[chrome.dark]
+window-bg = "linear-gradient(165deg, #15171b 0%, #18191e 50%, #1a191e 100%)"
+window-glass = "linear-gradient(165deg, rgba(21, 23, 27, 0.6) 0%, rgba(26, 25, 30, 0.5) 100%)"
+page-bg = "rgba(29, 31, 36, 0.94)"
+sidebar-bg = "transparent"
+detail-bg = "transparent"
+surface-shadow = "0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25)"
+surface-border = "rgba(255, 255, 255, 0.06)"
+text = "#d6d8dd"
+text-muted = "#8a8f99"
+text-faint = "#5d626c"
+accent = "#8fb0dd"
+divider = "rgba(255, 255, 255, 0.06)"
+hover-bg = "rgba(255, 255, 255, 0.05)"
+active-bg = "rgba(255, 255, 255, 0.08)"
+panel-bg = "rgba(32, 34, 40, 0.96)"
+panel-border = "rgba(255, 255, 255, 0.08)"
+tree-fg = "#c4c7ce"
+tree-dir-fg = "#d6d8dd"
+tree-icon = "#6e737d"
+tree-selected-bg = "rgba(255, 255, 255, 0.08)"
+tree-selected-fg = "#f1f2f4"
+tree-selected-shadow = "none"
+
+[elements.headings]
+weight = 620
+line-height = 1.35
+letter-spacing = "-0.012em"
+
+[elements.h1]
+size = "1.9em"
+weight = 680
+margin = ["1.2em", "0.7em"]
+letter-spacing = "-0.02em"
+
+[elements.h2]
+size = "1.42em"
+margin = ["1.8em", "0.6em"]
+
+[elements.h3]
+size = "1.18em"
+margin = ["1.5em", "0.45em"]
+
+[elements.h4]
+size = "1.04em"
+margin = ["1.3em", "0.4em"]
+
+[elements.h5]
+size = "0.95em"
+color = "$muted"
+
+[elements.h6]
+size = "0.85em"
+color = "$muted"
+letter-spacing = "0.06em"
+transform = "uppercase"
+
+[elements.strong]
+color = "$heading"
+weight = 620
+
+[elements.link]
+underline = "hover"
+
+[elements.blockquote]
+style = "bar"
+bar-width = "2px"
+bar-color = "$quote-bar"
+color = "$muted"
+italic = false
+indent = "0"
+
+[elements.code-block]
+style = "flat"
+bg = "$code-bg"
+radius = "8px"
+font-size = "0.86em"
+indent = "0"
+
+[elements.inline-code]
+bg = "$inline-code-bg"
+color = "$inline-code-text"
+border = "transparent"
+radius = "4px"
+
+[elements.table]
+style = "lines"
+border = "$border"
+header-bg = "transparent"
+header-transform = "none"
+stripe = "transparent"
+
+[elements.hr]
+color = "$border"
+thickness = "1px"
+
+[elements.list]
+bullet = "disc"
+marker-color = "$muted"
+
+[variants.tint]
+label = "Window Tint"
+default = "frost"
+
+[variants.tint.choices.frost]
+label = "Frost"
+swatch = "linear-gradient(165deg, #e8ebf0, #efedf0)"
+
+[variants.tint.choices.dusk]
+label = "Dusk"
+swatch = "linear-gradient(165deg, #efe7e6, #ece8ef)"
+
+[variants.tint.choices.dusk.chrome.light]
+window-bg = "linear-gradient(165deg, #efe8e6 0%, #eee9eb 50%, #ebe8ef 100%)"
+window-glass = "linear-gradient(165deg, rgba(239, 232, 230, 0.55) 0%, rgba(235, 232, 239, 0.45) 100%)"
+
+[variants.tint.choices.dusk.chrome.dark]
+window-bg = "linear-gradient(165deg, #1b1718 0%, #1c191c 50%, #1a181e 100%)"
+window-glass = "linear-gradient(165deg, rgba(27, 23, 24, 0.6) 0%, rgba(26, 24, 30, 0.5) 100%)"
+
+[variants.tint.choices.mist]
+label = "Mist"
+swatch = "linear-gradient(165deg, #e5ecec, #e9edf1)"
+
+[variants.tint.choices.mist.chrome.light]
+window-bg = "linear-gradient(165deg, #e4ebeb 0%, #e8edef 50%, #eaedf1 100%)"
+window-glass = "linear-gradient(165deg, rgba(228, 235, 235, 0.55) 0%, rgba(234, 237, 241, 0.45) 100%)"
+
+[variants.tint.choices.mist.chrome.dark]
+window-bg = "linear-gradient(165deg, #141a1a 0%, #161b1d 50%, #181a1f 100%)"
+window-glass = "linear-gradient(165deg, rgba(20, 26, 26, 0.6) 0%, rgba(24, 26, 31, 0.5) 100%)"
+
+[variants.frame]
+label = "Sidebar"
+default = "open"
+
+[variants.frame.choices.open]
+label = "Open (glass shows through)"
+
+[variants.frame.choices.framed]
+label = "Framed card"
+
+[variants.frame.choices.framed.layout]
+sidebar = "card"
+editor = "card"
+detail = "card"
+
+[variants.frame.choices.framed.chrome.light]
+sidebar-bg = "rgba(255, 255, 255, 0.45)"
+detail-bg = "rgba(255, 255, 255, 0.45)"
+
+[variants.frame.choices.framed.chrome.dark]
+sidebar-bg = "rgba(255, 255, 255, 0.03)"
+detail-bg = "rgba(255, 255, 255, 0.03)"

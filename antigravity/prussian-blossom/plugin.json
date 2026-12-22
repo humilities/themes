@@ -1,0 +1,16 @@
+{
+  "name": "prussian-blossom",
+  "displayName": "Prussian Blossom",
+  "description": "Paired Dark & Light UI themes inspired by Prussian-blue Almond Blossom cyanotype art, featuring widescreen Home and center-vignetted Chat wallpapers, bespoke syntax highlighting, and subtle drifting SVG petals.",
+  "version": "1.0.0",
+  "author": {
+    "name": "humilities",
+    "url": "https://github.com/humilities"
+  },
+  "homepage": "https://github.com/humilities/themes/tree/main/antigravity/prussian-blossom",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/humilities/themes"
+  },
+  "logo": "assets/logo.svg"
+}

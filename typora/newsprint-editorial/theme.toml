@@ -1,0 +1,318 @@
+#:schema https://docs.typora.io/schema/theme-1.json
+name = "Newsprint Editorial"
+color-scheme = "auto"
+author = "Custom"
+version = "1.0.0"
+description = "Modern editorial evolution of Newsprint: refined PT Serif + Noto Serif SC typography, crisp hierarchy, warm paper cards, callouts, and print polish."
+css = "theme.css"
+
+[vars]
+body-font = '"PT Serif", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STZhongsong", Georgia, serif'
+heading-font = '"PT Serif", "Noto Serif SC", "Source Han Serif SC", "Songti SC", Georgia, serif'
+mono-font = '"JetBrains Mono", "JetBrainsMono Nerd Font", Consolas, "Noto Serif SC", monospace'
+font-size = "16.5px"
+line-height = 1.78
+letter-spacing = "0.01em"
+content-width = "840px"
+paragraph-spacing = "1.15em"
+
+[vars.light]
+bg = "#f4f2ec"
+text = "#231917"
+heading = "#18100e"
+muted = "#6e655d"
+accent = "#1d5b82"
+link = "#1d5b82"
+syntax-marker = "#9a9288"
+border = "#d5cfc4"
+surface = "#ebe7de"
+surface-hover = "#e3ded3"
+code-bg = "#ebe7df"
+inline-code-bg = "#e8e3d9"
+highlight = "rgba(218, 173, 66, 0.28)"
+selection = "rgba(29, 91, 130, 0.18)"
+block-selection = "rgba(29, 91, 130, 0.12)"
+caret = "#1d5b82"
+del = "#8f857b"
+placeholder = "#9e968b"
+alert-note = "#1d5b82"
+alert-tip = "#2d6a4f"
+alert-important = "#6c4b8b"
+alert-warning = "#a66314"
+alert-caution = "#a63429"
+quote-bar = "#b8afa1"
+quote-bg = "rgba(184, 175, 161, 0.10)"
+code-border = "#dbd4c7"
+inline-code-text = "#8b3226"
+h2-rule = "#dfd9ce"
+table-stripe = "rgba(235, 231, 222, 0.48)"
+
+# Warm lamplight reading palette for dark mode
+[vars.dark]
+bg = "#1e1c1a"
+text = "#dfd9cf"
+heading = "#f0ebe1"
+muted = "#9b9387"
+accent = "#7eb0d5"
+link = "#7eb0d5"
+syntax-marker = "#70685e"
+border = "#3d3832"
+surface = "#272421"
+surface-hover = "#312d29"
+code-bg = "#272421"
+inline-code-bg = "#302c28"
+highlight = "rgba(218, 173, 66, 0.26)"
+selection = "rgba(126, 176, 213, 0.24)"
+block-selection = "rgba(126, 176, 213, 0.16)"
+caret = "#e6dfd5"
+del = "#7d756b"
+placeholder = "#70685e"
+alert-note = "#7eb0d5"
+alert-tip = "#6db38b"
+alert-important = "#b18fd0"
+alert-warning = "#d99d4e"
+alert-caution = "#dc6d61"
+quote-bar = "#5d564c"
+quote-bg = "rgba(255, 248, 235, 0.035)"
+code-border = "#3a352f"
+inline-code-text = "#e28775"
+h2-rule = "#332f2a"
+table-stripe = "rgba(255, 248, 235, 0.025)"
+
+[[fonts]]
+family = "PT Serif"
+src = "fonts/pt-serif-v11-latin-regular.woff2"
+weight = 400
+style = "normal"
+unicode-range = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+
+[[fonts]]
+family = "PT Serif"
+src = "fonts/pt-serif-v11-latin-italic.woff2"
+weight = 400
+style = "italic"
+unicode-range = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+
+[[fonts]]
+family = "PT Serif"
+src = "fonts/pt-serif-v11-latin-700.woff2"
+weight = 700
+style = "normal"
+unicode-range = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+
+[[fonts]]
+family = "PT Serif"
+src = "fonts/pt-serif-v11-latin-700italic.woff2"
+weight = 700
+style = "italic"
+unicode-range = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+
+[[fonts]]
+family = "Noto Serif SC"
+src = "fonts/NotoSerifSC-VariableFont_wght.ttf"
+weight = "200 900"
+style = "normal"
+
+[[fonts]]
+family = "JetBrains Mono"
+src = "fonts/jetbrains-mono-var.woff2"
+weight = "100 800"
+style = "normal"
+
+[syntax]
+light = "everforest-light"
+dark = "everforest-dark"
+
+[elements.headings]
+weight = 700
+line-height = 1.32
+letter-spacing = "-0.01em"
+rule-color = "$border"
+
+[elements.h1]
+size = "2.1em"
+weight = 700
+line-height = 1.25
+margin = ["1.5em", "0.85em"]
+rule = "below"
+
+[elements.h2]
+size = "1.55em"
+weight = 700
+line-height = 1.3
+margin = ["1.85em", "0.7em"]
+rule = "below"
+rule-color = "$h2-rule"
+
+[elements.h3]
+size = "1.28em"
+weight = 600
+line-height = 1.35
+margin = ["1.55em", "0.55em"]
+
+[elements.h4]
+size = "1.12em"
+weight = 600
+color = "$heading"
+margin = ["1.35em", "0.45em"]
+
+[elements.h5]
+size = "1.02em"
+weight = 600
+color = "$muted"
+margin = ["1.2em", "0.35em"]
+
+[elements.h6]
+size = "0.94em"
+weight = 600
+color = "$muted"
+letter-spacing = "0.04em"
+margin = ["1.1em", "0.3em"]
+
+[elements.strong]
+color = "$heading"
+weight = 700
+
+[elements.link]
+underline = "hover"
+
+[elements.blockquote]
+style = "bar"
+bar-width = "3px"
+bar-color = "$quote-bar"
+color = "$muted"
+bg = "$quote-bg"
+italic = false
+indent = "0"
+
+[elements.code-block]
+style = "card"
+bg = "$code-bg"
+border = "$code-border"
+radius = "8px"
+font-size = "0.86em"
+indent = "0"
+
+[elements.inline-code]
+bg = "$inline-code-bg"
+color = "$inline-code-text"
+border = "$code-border"
+radius = "4px"
+
+[elements.table]
+style = "lines"
+border = "$border"
+header-bg = "$surface"
+header-transform = "none"
+stripe = "$table-stripe"
+
+[elements.hr]
+color = "$border"
+thickness = "1px"
+
+[elements.list]
+bullet = "disc"
+marker-color = "$muted"
+
+[chrome]
+tree-selected-radius = "6px"
+
+[chrome.light]
+window-bg = "#f4f2ec"
+sidebar-bg = "#f4f2ec"
+detail-bg = "#f4f2ec"
+page-bg = "#f4f2ec"
+text = "#231917"
+text-muted = "#6e655d"
+text-faint = "#948b81"
+divider = "rgba(35, 25, 23, 0.055)"
+border = "rgba(35, 25, 23, 0.06)"
+hover-bg = "rgba(35, 25, 23, 0.055)"
+active-bg = "rgba(35, 25, 23, 0.09)"
+panel-bg = "#f7f5f0"
+panel-border = "rgba(35, 25, 23, 0.10)"
+tree-fg = "#3a302b"
+tree-dir-fg = "#231917"
+tree-icon = "#7c7268"
+tree-selected-bg = "rgba(29, 91, 130, 0.10)"
+tree-selected-fg = "#163f5b"
+
+[chrome.dark]
+window-bg = "#1e1c1a"
+sidebar-bg = "#1e1c1a"
+detail-bg = "#1e1c1a"
+page-bg = "#1e1c1a"
+text = "#dfd9cf"
+text-muted = "#9b9387"
+text-faint = "#6e675d"
+divider = "rgba(255, 248, 235, 0.06)"
+border = "rgba(255, 248, 235, 0.07)"
+hover-bg = "rgba(255, 248, 235, 0.055)"
+active-bg = "rgba(255, 248, 235, 0.09)"
+panel-bg = "#25221f"
+panel-border = "rgba(255, 248, 235, 0.11)"
+tree-fg = "#ccc5ba"
+tree-dir-fg = "#ebe5da"
+tree-icon = "#8f877b"
+tree-selected-bg = "rgba(126, 176, 213, 0.14)"
+tree-selected-fg = "#eef5fb"
+
+[variants.width]
+label = "Column Width"
+default = "editorial"
+
+[variants.width.choices.editorial]
+label = "Editorial (840px)"
+
+[variants.width.choices.editorial.vars]
+content-width = "840px"
+
+[variants.width.choices.classic]
+label = "Classic Column (720px)"
+
+[variants.width.choices.classic.vars]
+content-width = "720px"
+
+[variants.width.choices.wide]
+label = "Wide (1040px)"
+
+[variants.width.choices.wide.vars]
+content-width = "1040px"
+
+[variants.paper]
+label = "Paper Tone"
+default = "newsprint"
+
+[variants.paper.choices.newsprint]
+label = "Newsprint"
+swatch = "#f4f2ec"
+
+[variants.paper.choices.ivory]
+label = "Warm Ivory"
+swatch = "#faf8f2"
+
+[variants.paper.choices.ivory.vars.light]
+bg = "#faf8f2"
+surface = "#f1eee6"
+code-bg = "#f2efe8"
+
+[variants.paper.choices.ivory.chrome.light]
+window-bg = "#faf8f2"
+sidebar-bg = "#faf8f2"
+detail-bg = "#faf8f2"
+page-bg = "#faf8f2"
+
+[variants.paper.choices.sepia]
+label = "Vintage Sepia"
+swatch = "#ede6d6"
+
+[variants.paper.choices.sepia.vars.light]
+bg = "#ede6d6"
+surface = "#e3dac7"
+code-bg = "#e4dcc9"
+
+[variants.paper.choices.sepia.chrome.light]
+window-bg = "#ede6d6"
+sidebar-bg = "#ede6d6"
+detail-bg = "#ede6d6"
+page-bg = "#ede6d6"

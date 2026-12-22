@@ -1,0 +1,132 @@
+/* Prism Glass v2 — restraint: glass in the frame, calm paper in the middle. */
+
+/* Subtle glass blur on the editor card and optional framed sidebar/detail cards. */
+:root:where([data-ty-theme="user.local/prism-glass"][data-ty-layout-editor="card"]) .wb-editor-stack,
+:root:where([data-ty-theme="user.local/prism-glass"][data-ty-layout-sidebar="card"]) .wb-sidebar,
+:root:where([data-ty-theme="user.local/prism-glass"][data-ty-layout-detail="card"]) .wb-detail {
+  -webkit-backdrop-filter: blur(24px) saturate(150%);
+  backdrop-filter: blur(24px) saturate(150%);
+}
+
+/* Floating toolbar is the one in-page element that sits over content: blur it. */
+:root:where([data-ty-theme="user.local/prism-glass"]) .ty-editor-toolbar {
+  background: color-mix(in srgb, var(--color-bg) 78%, transparent);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  backdrop-filter: blur(20px) saturate(160%);
+  border-color: var(--wb-surface-border);
+}
+
+/* Quiet sidebar footer: no hard rules */
+:root:where([data-ty-theme="user.local/prism-glass"]) .wb-sidebar-footer,
+:root:where([data-ty-theme="user.local/prism-glass"]) .wb-sidebar-newfile {
+  border-top-color: transparent;
+}
+:root:where([data-ty-theme="user.local/prism-glass"]) .wb-sidebar-footer-more {
+  border-inline-start-color: transparent;
+}
+:root:where([data-ty-theme="user.local/prism-glass"]) .wb-tree-row--selected::before {
+  display: none;
+}
+:root:where([data-ty-theme="user.local/prism-glass"]) .wb-tree-row:not(.wb-tree-row--selected):hover,
+:root:where([data-ty-theme="user.local/prism-glass"]) .wb-tree-row:not(.wb-tree-row--selected)[data-state="open"] {
+  border-radius: 7px;
+  box-shadow: none;
+}
+
+/* Typography */
+:root:where([data-ty-theme="user.local/prism-glass"]) .ty-document {
+  font-feature-settings: "cv11" 1, "ss01" 1;
+  text-rendering: optimizeLegibility;
+}
+:root:where([data-ty-theme="user.local/prism-glass"]) .ty-document .md-p a,
+:root:where([data-ty-theme="user.local/prism-glass"]) .ty-document .md-list-item a {
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+:root:where([data-ty-theme="user.local/prism-glass"]) .ty-document .md-p code,
+:root:where([data-ty-theme="user.local/prism-glass"]) .ty-document .md-list-item code,
+:root:where([data-ty-theme="user.local/prism-glass"]) .ty-document .md-table-grid code {
+  padding: 0.1em 0.36em;
+  font-size: 0.86em;
+}
+
+/* Code: flat tinted sheet, no outline */
+:root:where([data-ty-theme="user.local/prism-glass"]) .ty-document pre.md-fences {
+  margin-block: 1.3em;
+}
+:root:where([data-ty-theme="user.local/prism-glass"]) .ty-document pre.md-fences .md-code-inner {
+  line-height: 1.65;
+}
+
+/* Alerts: whisper tint + thin rule, nothing else */
+:root:where([data-ty-theme="user.local/prism-glass"]) .ty-document .md-alert {
+  background: color-mix(in srgb, var(--md-alert-color) 6%, var(--color-bg));
+  border-inline-start-width: 2px;
+  border-radius: 0 6px 6px 0;
+  padding: 0.75em 1.1em 0.85em;
+}
+:root:where([data-ty-theme="user.local/prism-glass"]) .ty-document .md-alert-title {
+  font-size: 0.82em;
+  letter-spacing: 0.02em;
+}
+
+/* Tables: header hairline + row hairlines, numerals aligned */
+:root:where([data-ty-theme="user.local/prism-glass"]) .ty-document .md-table-grid {
+  font-variant-numeric: tabular-nums;
+}
+:root:where([data-ty-theme="user.local/prism-glass"]) .ty-document .md-table-grid th {
+  font-weight: 600;
+  color: var(--color-heading);
+  border-bottom: 1px solid color-mix(in srgb, var(--color-text) 22%, transparent);
+}
+
+/* Images */
+:root:where([data-ty-theme="user.local/prism-glass"]) .ty-document .md-image-preview,
+:root:where([data-ty-theme="user.local/prism-glass"]) .ty-document .md-reference-image-preview {
+  border-radius: 6px;
+}
+
+/* Tasks */
+:root:where([data-ty-theme="user.local/prism-glass"]) .ty-document .md-task-list-control {
+  border-radius: 4px;
+}
+:root:where([data-ty-theme="user.local/prism-glass"]) .ty-document .md-task-list-item:has(> .md-task-list-control:checked) {
+  color: var(--color-muted);
+}
+
+/* Print / PDF */
+@page {
+  margin: 20mm 22mm;
+}
+
+@media print {
+  :root:where([data-ty-theme="user.local/prism-glass"]) {
+    --color-bg: #ffffff;
+    --wb-page-bg: #ffffff;
+    --color-text: #1f2228;
+    --color-heading: #0f1115;
+    --color-muted: #5b606a;
+    --color-code-bg: #f4f5f7;
+    --color-inline-code-bg: #f1f2f4;
+    --ty-content-width: 100%;
+    --ty-font-size: 10.5pt;
+    --ty-line-height: 1.65;
+  }
+  :root:where([data-ty-theme="user.local/prism-glass"]) .typora-export-content,
+  :root:where([data-ty-theme="user.local/prism-glass"]) .typora-export--with-sidebar .typora-export-content {
+    width: auto;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 2mm;
+  }
+  :root:where([data-ty-theme="user.local/prism-glass"]) .ty-document .md-heading,
+  :root:where([data-ty-theme="user.local/prism-glass"]) .typora-export-content :is(h1, h2, h3, h4, h5, h6) {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  :root:where([data-ty-theme="user.local/prism-glass"]) .ty-document :is(.md-fences, .md-blockquote, .md-alert, .md-table, .md-image),
+  :root:where([data-ty-theme="user.local/prism-glass"]) .typora-export-content :is(pre, blockquote, .md-alert, table, figure) {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

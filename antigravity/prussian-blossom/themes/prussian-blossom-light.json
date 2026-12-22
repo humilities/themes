@@ -1,0 +1,62 @@
+{
+  "id": "prussian-blossom-light",
+  "label": "Prussian Blossom",
+  "mode": "light",
+  "seeds": {
+    "background": "#f5f3ee",
+    "foreground": "#102a43",
+    "primary": "#0e3f6e",
+    "primaryForeground": "#f7f9fb",
+    "codeForeground": "#134873",
+    "sidebar": "#ece9e1",
+    "card": "#fbf9f4eb",
+    "homeGlow": "#234f751c",
+    "border": "#143d6626",
+    "cardBorder": "#234f7547",
+    "link": "#11528a",
+    "success": "#1f6f54",
+    "warning": "#94610e",
+    "error": "#b53844",
+    "sidebarStrong": "#e3dfd5",
+    "cardStrong": "#fffdf8",
+    "borderStrong": "#143d6647",
+    "cardBorderStrong": "#0e3f6e6e"
+  },
+  "syntax": {
+    "comment": "#5c768d",
+    "punctuation": "#4d6982",
+    "property": "#155380",
+    "deleted": "#b53844",
+    "inserted": "#1f6f54",
+    "tag": "#0e487a",
+    "constant": "#8c5218",
+    "number": "#9e4c1d",
+    "string": "#216b55",
+    "attrName": "#2c5d87",
+    "builtin": "#0f6573",
+    "operator": "#365878",
+    "variable": "#15324d",
+    "attrValue": "#216b55",
+    "keyword": "#0b3c6b",
+    "function": "#543c82",
+    "className": "#1b5e7a",
+    "regex": "#963c5e"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.webp",
+      "rendering": "auto",
+      "opacity": 0.9
+    },
+    "chat": {
+      "src": "assets/chat-light.webp",
+      "rendering": "auto",
+      "opacity": 0.6
+    },
+    "chatColumn": {
+      "src": "assets/petals-light.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  }
+}
