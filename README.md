@@ -2,6 +2,8 @@
 
 A personal collection of crafted UI and editor themes across **Antigravity**, **Typora 2.0**, and future apps.
 
+> **Design System**: The **Prussian Blossom** design language paradigm is documented in **[`DESIGN_LANGUAGE.md`](./DESIGN_LANGUAGE.md)** — *"Painted Atmosphere, Living Restraint."*
+
 ## Antigravity
 
 ### [Prussian Blossom](./antigravity/prussian-blossom/)
@@ -52,6 +54,7 @@ themes/
 ├── docs/
 │   └── previews/               # Real app preview screenshots
 ├── .gitignore
+├── DESIGN_LANGUAGE.md          # Prussian Blossom design language specification
 ├── LICENSE
 └── README.md
 ```
