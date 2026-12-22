@@ -8,9 +8,9 @@ A personal collection of crafted UI and editor themes across **Antigravity**, **
 
 Paired **Dark & Light** UI theme plugin inspired by Prussian-blue Almond Blossom cyanotype art and blue-and-white porcelain watercolor washes on warm archival rice paper. Includes widescreen `16:9` Home wallpapers, calm center-vignetted Chat wallpapers, zero-clip drifting SVG petals, bespoke Prism syntax highlighting, and WCAG-verified palettes.
 
-| Dark Mode | Light Mode |
+| Dark Mode (Night Cyanotype) | Light Mode (Porcelain on Rice Paper) |
 | :---: | :---: |
-| ![Prussian Blossom Dark](antigravity/prussian-blossom/assets/home-dark.webp) | ![Prussian Blossom Light](antigravity/prussian-blossom/assets/home-light.webp) |
+| ![Prussian Blossom Dark Preview](docs/previews/antigravity-prussian-blossom-dark.jpg) | ![Prussian Blossom Light Preview](docs/previews/antigravity-prussian-blossom-light.jpg) |
 
 ```bash
 git clone https://github.com/humilities/themes.git
@@ -49,6 +49,8 @@ themes/
 ├── typora/
 │   ├── prism-glass/            # Typora 2.0 theme (auto light/dark)
 │   └── newsprint-editorial/    # Typora 2.0 theme (auto light/dark)
+├── docs/
+│   └── previews/               # Real app preview screenshots
 ├── .gitignore
 ├── LICENSE
 └── README.md

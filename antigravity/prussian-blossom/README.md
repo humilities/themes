@@ -4,7 +4,16 @@ Paired **Dark** & **Light** UI theme plugin for **Antigravity**, inspired by Pru
 
 | Dark Mode (Night Cyanotype) | Light Mode (Porcelain on Rice Paper) |
 | :---: | :---: |
-| ![Prussian Blossom Dark](assets/home-dark.webp) | ![Prussian Blossom Light](assets/home-light.webp) |
+| ![Prussian Blossom Dark Preview](../../docs/previews/antigravity-prussian-blossom-dark.jpg) | ![Prussian Blossom Light Preview](../../docs/previews/antigravity-prussian-blossom-light.jpg) |
+
+<details>
+<summary>View standalone 16:9 Home wallpaper artwork</summary>
+
+| Dark Wallpaper | Light Wallpaper |
+| :---: | :---: |
+| ![Dark Home Wallpaper](assets/home-dark.webp) | ![Light Home Wallpaper](assets/home-light.webp) |
+
+</details>
 
 ## Features
 
