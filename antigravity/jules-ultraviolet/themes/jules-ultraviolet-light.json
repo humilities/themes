@@ -1,0 +1,62 @@
+{
+  "id": "jules-ultraviolet-light",
+  "label": "Jules Ultraviolet",
+  "mode": "light",
+  "seeds": {
+    "background": "#f2edf9",
+    "foreground": "#200e3d",
+    "primary": "#5a29b0",
+    "primaryForeground": "#faf7ff",
+    "codeForeground": "#006987",
+    "sidebar": "#e7e0f2",
+    "card": "#fbf9ffeb",
+    "homeGlow": "#6f3dc71f",
+    "border": "#4d288c29",
+    "cardBorder": "#6135ad4d",
+    "link": "#006f8f",
+    "success": "#0d735d",
+    "warning": "#8f5f00",
+    "error": "#b51f6a",
+    "sidebarStrong": "#ddd4ec",
+    "cardStrong": "#fefcff",
+    "borderStrong": "#4d288c4d",
+    "cardBorderStrong": "#5a29b078"
+  },
+  "syntax": {
+    "comment": "#69558c",
+    "punctuation": "#58447a",
+    "property": "#006785",
+    "deleted": "#b51f6a",
+    "inserted": "#0d735d",
+    "tag": "#ab1d77",
+    "constant": "#a81d6f",
+    "number": "#945a00",
+    "string": "#8a5c00",
+    "attrName": "#5f2cb8",
+    "builtin": "#006f8f",
+    "operator": "#4f367a",
+    "variable": "#200e3d",
+    "attrValue": "#8a5c00",
+    "keyword": "#ab1d77",
+    "function": "#006785",
+    "className": "#5a29b0",
+    "regex": "#a83823"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.webp",
+      "rendering": "auto",
+      "opacity": 0.9
+    },
+    "chat": {
+      "src": "assets/chat-light.webp",
+      "rendering": "auto",
+      "opacity": 0.56
+    },
+    "chatColumn": {
+      "src": "assets/ambient-light.svg",
+      "rendering": "auto",
+      "opacity": 0.88
+    }
+  }
+}

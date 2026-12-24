@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid meet">
+  <style><![CDATA[
+    .sprite {
+      transform-box: fill-box;
+      transform-origin: center;
+      will-change: transform, opacity;
+      opacity: 0.22;
+    }
+
+    /* Static calm resting positions for reduced-motion default */
+    .p1 { transform: translate(0px, 210px); opacity: 0.22; }
+    .p2 { transform: translate(0px, 470px); opacity: 0.14; }
+    .p3 { transform: translate(0px, 720px); opacity: 0.20; }
+    .p4 { transform: translate(0px, 240px); opacity: 0.22; }
+    .p5 { transform: translate(0px, 510px); opacity: 0.14; }
+    .p6 { transform: translate(0px, 760px); opacity: 0.20; }
+    .g1 { transform: translate(0px, 340px); opacity: 0.16; }
+    .g2 { transform: translate(0px, 640px); opacity: 0.16; }
+    .m1 { transform: translate(0px, 820px); opacity: 0.24; }
+    .m2 { transform: translate(0px, 190px); opacity: 0.20; }
+
+    @keyframes floatSlowA {
+      0%   { transform: translate(-4px, 110px); opacity: 0; }
+      20%  { opacity: var(--op, 0.28); }
+      52%  { transform: translate(6px, 260px); }
+      80%  { opacity: var(--op, 0.28); }
+      100% { transform: translate(-2px, 420px); opacity: 0; }
+    }
+
+    @keyframes floatSlowB {
+      0%   { transform: translate(5px, 360px); opacity: 0; }
+      22%  { opacity: var(--op, 0.26); }
+      54%  { transform: translate(-6px, 520px); }
+      78%  { opacity: var(--op, 0.26); }
+      100% { transform: translate(4px, 690px); opacity: 0; }
+    }
+
+    @keyframes floatSlowC {
+      0%   { transform: translate(-4px, 520px); opacity: 0; }
+      20%  { opacity: var(--op, 0.24); }
+      50%  { transform: translate(5px, 680px); }
+      80%  { opacity: var(--op, 0.24); }
+      100% { transform: translate(-3px, 850px); opacity: 0; }
+    }
+
+    @keyframes bobGentle {
+      0%, 100% { transform: translate(0px, var(--y, 780px)); opacity: var(--op, 0.24); }
+      50%      { transform: translate(4px, calc(var(--y, 780px) - 22px)); opacity: var(--op-hi, 0.30); }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .p1 { --op: 0.30; animation: floatSlowA 29s ease-in-out -4s infinite; }
+      .p2 { --op: 0.26; animation: floatSlowB 34s ease-in-out -17s infinite; }
+      .p3 { --op: 0.28; animation: floatSlowC 31s ease-in-out -9s infinite; }
+      .p4 { --op: 0.30; animation: floatSlowA 33s ease-in-out -21s infinite; }
+      .p5 { --op: 0.25; animation: floatSlowB 37s ease-in-out -12s infinite; }
+      .p6 { --op: 0.28; animation: floatSlowC 28s ease-in-out -24s infinite; }
+      .g1 { --op: 0.22; animation: floatSlowA 38s ease-in-out -14s infinite; }
+      .g2 { --op: 0.22; animation: floatSlowC 36s ease-in-out -27s infinite; }
+      .m1 { --y: 800px; --op: 0.24; --op-hi: 0.30; animation: bobGentle 26s ease-in-out -6s infinite; }
+      .m2 { --y: 190px; --op: 0.20; --op-hi: 0.26; animation: bobGentle 30s ease-in-out -15s infinite; }
+    }
+  ]]></style>
+
+  <!-- Left outer safe band (x: 72, 102, 128, 152) -->
+  <g transform="translate(76 0)" shape-rendering="crispEdges">
+    <g class="sprite p1">
+      <!-- Cyan pixel plus sparkle -->
+      <rect x="-2" y="-7" width="4" height="14" fill="#22d3ee"/>
+      <rect x="-7" y="-2" width="14" height="4" fill="#22d3ee"/>
+    </g>
+  </g>
+  <g transform="translate(132 0)" shape-rendering="crispEdges">
+    <g class="sprite p2">
+      <!-- Amber hollow pixel cursor -->
+      <rect x="-5" y="-5" width="10" height="10" fill="none" stroke="#ffc533" stroke-width="2.5"/>
+    </g>
+  </g>
+  <g transform="translate(94 0)" shape-rendering="crispEdges">
+    <g class="sprite p3">
+      <!-- Magenta pixel diamond -->
+      <rect x="-2" y="-6" width="4" height="4" fill="#f26ac2"/>
+      <rect x="-6" y="-2" width="4" height="4" fill="#f26ac2"/>
+      <rect x="2" y="-2" width="4" height="4" fill="#f26ac2"/>
+      <rect x="-2" y="2" width="4" height="4" fill="#f26ac2"/>
+    </g>
+  </g>
+  <g transform="translate(116 0)" shape-rendering="crispEdges">
+    <g class="sprite g1">
+      <!-- Soft violet Bayer dot pair -->
+      <rect x="-6" y="-4" width="4" height="4" fill="#9c72e8"/>
+      <rect x="2" y="0" width="4" height="4" fill="#9c72e8"/>
+      <rect x="-6" y="4" width="4" height="4" fill="#6f44b8"/>
+    </g>
+  </g>
+  <g transform="translate(108 0)" shape-rendering="crispEdges">
+    <g class="sprite m1">
+      <!-- Subtle mini pixel octopus emblem -->
+      <g transform="translate(-14 -12)">
+        <rect x="8" y="0" width="12" height="2" fill="#f1e9ff"/>
+        <rect x="4" y="2" width="20" height="2" fill="#f1e9ff"/>
+        <rect x="2" y="4" width="24" height="14" fill="#f1e9ff"/>
+        <rect x="2" y="18" width="6" height="4" fill="#f1e9ff"/>
+        <rect x="11" y="18" width="6" height="4" fill="#f1e9ff"/>
+        <rect x="20" y="18" width="6" height="4" fill="#f1e9ff"/>
+        <rect x="6" y="2" width="16" height="2" fill="#6a38cc"/>
+        <rect x="4" y="4" width="20" height="12" fill="#6a38cc"/>
+        <rect x="8" y="8" width="3" height="4" fill="#14052e"/>
+        <rect x="17" y="8" width="3" height="4" fill="#14052e"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Right outer safe band (x: 668, 692, 718, 724) -->
+  <g transform="translate(720 0)" shape-rendering="crispEdges">
+    <g class="sprite p4">
+      <!-- Amber pixel plus sparkle -->
+      <rect x="-2" y="-7" width="4" height="14" fill="#ffc533"/>
+      <rect x="-7" y="-2" width="14" height="4" fill="#ffc533"/>
+    </g>
+  </g>
+  <g transform="translate(668 0)" shape-rendering="crispEdges">
+    <g class="sprite p5">
+      <!-- Magenta pixel bracket pair -->
+      <rect x="-6" y="-6" width="3" height="12" fill="#f26ac2"/>
+      <rect x="3" y="-6" width="3" height="12" fill="#f26ac2"/>
+      <rect x="-6" y="-6" width="5" height="2.5" fill="#f26ac2"/>
+      <rect x="1" y="3.5" width="5" height="2.5" fill="#f26ac2"/>
+    </g>
+  </g>
+  <g transform="translate(708 0)" shape-rendering="crispEdges">
+    <g class="sprite p6">
+      <!-- Cyan hollow pixel square -->
+      <rect x="-5" y="-5" width="10" height="10" fill="none" stroke="#22d3ee" stroke-width="2.5"/>
+    </g>
+  </g>
+  <g transform="translate(684 0)" shape-rendering="crispEdges">
+    <g class="sprite g2">
+      <!-- Soft violet Bayer triad -->
+      <rect x="-6" y="-4" width="4" height="4" fill="#9c72e8"/>
+      <rect x="2" y="-4" width="4" height="4" fill="#6f44b8"/>
+      <rect x="-2" y="2" width="4" height="4" fill="#9c72e8"/>
+    </g>
+  </g>
+  <g transform="translate(690 0)" shape-rendering="crispEdges">
+    <g class="sprite m2">
+      <!-- Tiny floating terminal cursor square -->
+      <rect x="-4" y="-6" width="8" height="12" fill="#8e60e6"/>
+      <rect x="-4" y="-6" width="8" height="2" fill="#22d3ee"/>
+    </g>
+  </g>
+</svg>
