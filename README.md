@@ -2,11 +2,11 @@
 
 A personal collection of crafted UI and editor themes across **Antigravity**, **Typora 2.0**, and future apps.
 
-> **Design System**: The **Prussian Blossom** design language paradigm is documented in **[`DESIGN_LANGUAGE.md`](./DESIGN_LANGUAGE.md)** — *"Painted Atmosphere, Living Restraint."*
+> **Flagship Design System**: The **Prussian Blossom** design language paradigm is documented in **[`DESIGN_LANGUAGE.md`](./DESIGN_LANGUAGE.md)** — *"Painted Atmosphere, Living Restraint."*
 
 ## Antigravity
 
-### [Prussian Blossom](./antigravity/prussian-blossom/)
+### Flagship · [Prussian Blossom](./antigravity/prussian-blossom/)
 
 Paired **Dark & Light** UI theme plugin inspired by Prussian-blue Almond Blossom cyanotype art and blue-and-white porcelain watercolor washes on warm archival rice paper. Includes widescreen `16:9` Home wallpapers, calm center-vignetted Chat wallpapers, zero-clip drifting SVG petals, bespoke Prism syntax highlighting, and WCAG-verified palettes.
 
@@ -17,6 +17,18 @@ Paired **Dark & Light** UI theme plugin inspired by Prussian-blue Almond Blossom
 ```bash
 git clone https://github.com/humilities/themes.git
 agy plugin install ./themes/antigravity/prussian-blossom
+```
+
+### Alternate Series · [Jules Ultraviolet](./antigravity/jules-ultraviolet/)
+
+Standalone **Dark & Light** retro pixel-terminal theme kept visually and structurally distinct from **Prussian Blossom** (own spec in [`antigravity/jules-ultraviolet/DESIGN.md`](./antigravity/jules-ultraviolet/DESIGN.md)). Inspired by the deep ultraviolet aesthetic of **Jules**, featuring `8×8` Bayer-dithered pixel borders, subtle ASCII matrix canopies, wavy dividers, an 8-bit octopus badge, and arcade-calibrated syntax highlighting.
+
+| Dark Mode (Ultraviolet Terminal) | Light Mode (Lavender Lab Paper) |
+| :---: | :---: |
+| ![Jules Ultraviolet Dark Preview](docs/previews/antigravity-jules-ultraviolet-dark.jpg) | ![Jules Ultraviolet Light Preview](docs/previews/antigravity-jules-ultraviolet-light.jpg) |
+
+```bash
+agy plugin install ./themes/antigravity/jules-ultraviolet
 ```
 
 ---
@@ -47,14 +59,17 @@ cp -r ./typora/prism-glass ./typora/newsprint-editorial ~/.config/Typora/Themes/
 ```text
 themes/
 ├── antigravity/
-│   └── prussian-blossom/       # Antigravity UI theme plugin (Dark & Light)
+│   ├── prussian-blossom/       # [Flagship] Antigravity UI theme plugin (Dark & Light)
+│   └── jules-ultraviolet/      # [Alternate] Retro ultraviolet pixel-terminal plugin + DESIGN.md
 ├── typora/
 │   ├── prism-glass/            # Typora 2.0 theme (auto light/dark)
 │   └── newsprint-editorial/    # Typora 2.0 theme (auto light/dark)
 ├── docs/
-│   └── previews/               # Real app preview screenshots
+│   └── previews/               # App screenshots & rendered theme previews
+├── scripts/
+│   └── verify_theme.py         # Strict manifest, SVG safety, and WCAG contrast checker
 ├── .gitignore
-├── DESIGN_LANGUAGE.md          # Prussian Blossom design language specification
+├── DESIGN_LANGUAGE.md          # Flagship Prussian Blossom design language specification
 ├── LICENSE
 └── README.md
 ```
